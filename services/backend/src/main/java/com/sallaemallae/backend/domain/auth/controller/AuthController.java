@@ -16,6 +16,8 @@ import com.sallaemallae.backend.domain.auth.dto.SendCodeRequest;
 import com.sallaemallae.backend.domain.auth.dto.SendCodeResponse;
 import com.sallaemallae.backend.domain.auth.dto.SignupRequest;
 import com.sallaemallae.backend.domain.auth.dto.SignupResponse;
+import com.sallaemallae.backend.domain.auth.dto.StepUpVerifyRequest;
+import com.sallaemallae.backend.domain.auth.dto.StepUpVerifyResponse;
 import com.sallaemallae.backend.domain.auth.dto.VerifyCodeRequest;
 import com.sallaemallae.backend.domain.auth.dto.VerifyCodeResponse;
 import com.sallaemallae.backend.domain.auth.exception.AuthErrorCode;
@@ -263,6 +265,24 @@ public class AuthController {
     LoginResponse loginResponse = authService.oauthTermsAgree(
         request, deviceId, userAgent, ipAddress, response);
     return ApiResponse.success(loginResponse);
+  }
+
+  @Operation(summary = "Step-up 인증", description = "민감한 작업 수행 전 추가 인증을 진행합니다. 비밀번호 검증 후 ELEVATED 레벨의 Access Token을 발급합니다.")
+  @ApiResponses({
+      @io.swagger.v3.oas.annotations.responses.ApiResponse(responseCode = "200", description = "Step-up 인증 성공"),
+      @io.swagger.v3.oas.annotations.responses.ApiResponse(responseCode = "400", description = "지원하지 않는 인증 방식"),
+      @io.swagger.v3.oas.annotations.responses.ApiResponse(responseCode = "401", description = "비밀번호 불일치/인증 필요"),
+      @io.swagger.v3.oas.annotations.responses.ApiResponse(responseCode = "403", description = "소셜 계정은 비밀번호 인증 불가")
+  })
+  @PostMapping("/step-up/verify")
+  public ApiResponse<StepUpVerifyResponse> stepUpVerify(
+      @Valid @RequestBody StepUpVerifyRequest request,
+      @Parameter(description = "Bearer {accessToken}", required = true) @RequestHeader("Authorization") String authorization,
+      @Parameter(description = "기기 고유 식별자", required = true) @RequestHeader("X-Device-Id") String deviceId) {
+
+    String accessToken = extractAccessToken(authorization);
+    StepUpVerifyResponse stepUpResponse = authService.stepUpVerify(request, accessToken, deviceId);
+    return ApiResponse.success(stepUpResponse);
   }
 
   @Operation(summary = "디바이스 세션 목록 조회", description = "현재 로그인된 모든 디바이스 세션을 조회합니다.")

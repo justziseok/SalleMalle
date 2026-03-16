@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__notion__notion-search",
+      "mcp__notion__notion-fetch",
+      "Bash(./mvnw compile:*)",
+      "mcp__atlassian__getVisibleJiraProjects",
+      "mcp__atlassian__searchJiraIssuesUsingJql",
+      "mcp__atlassian__lookupJiraAccountId",
+      "mcp__atlassian__getJiraIssue",
+      "mcp__atlassian__createJiraIssue",
+      "Bash(export:*)",
+      "mcp__notion__notion-get-users",
+      "Bash(xargs grep:*)",
+      "Bash(./gradlew compileJava:*)",
+      "Bash(where java)",
+      "Read(//c/Program Files/**)",
+      "Bash(ls:*)",
+      "mcp__atlassian__getAccessibleAtlassianResources",
+      "mcp__atlassian__editJiraIssue"
+    ]
+  }
+}

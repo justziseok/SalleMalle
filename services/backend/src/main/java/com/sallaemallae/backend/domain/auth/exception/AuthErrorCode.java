@@ -55,6 +55,11 @@ public enum AuthErrorCode implements ErrorCode {
   SESSION_NOT_FOUND(404, "SESSION_001", "해당 디바이스 세션을 찾을 수 없습니다."),
   SESSION_CANNOT_REVOKE_CURRENT(400, "SESSION_002", "현재 사용 중인 세션은 제거할 수 없습니다."),
 
+  // Step-up 인증
+  AUTH_STEP_UP_REQUIRED(403, "STEPUP_001", "민감한 작업을 수행하려면 추가 인증이 필요합니다."),
+  AUTH_STEP_UP_EXPIRED(403, "STEPUP_002", "추가 인증이 만료되었습니다. 다시 인증해주세요."),
+  AUTH_STEP_UP_INVALID_METHOD(400, "STEPUP_003", "지원하지 않는 인증 방식입니다."),
+
   // Rate Limit
   RATE_EXCEEDED(429, "RATE_001", "요청 횟수를 초과했습니다. 잠시 후 다시 시도해주세요."),
   EMAIL_RATE_EXCEEDED(429, "RATE_002", "이메일 발송 횟수를 초과했습니다. 잠시 후 다시 시도해주세요.");

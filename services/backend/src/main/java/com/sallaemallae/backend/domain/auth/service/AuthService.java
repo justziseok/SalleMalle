@@ -11,6 +11,8 @@ import com.sallaemallae.backend.domain.auth.dto.PasswordResetConfirmRequest;
 import com.sallaemallae.backend.domain.auth.dto.PasswordResetRequestDto;
 import com.sallaemallae.backend.domain.auth.dto.RefreshResponse;
 import com.sallaemallae.backend.domain.auth.dto.SendCodeRequest;
+import com.sallaemallae.backend.domain.auth.dto.StepUpVerifyRequest;
+import com.sallaemallae.backend.domain.auth.dto.StepUpVerifyResponse;
 import com.sallaemallae.backend.domain.auth.dto.SendCodeResponse;
 import com.sallaemallae.backend.domain.auth.dto.SignupRequest;
 import com.sallaemallae.backend.domain.auth.dto.SignupResponse;
@@ -55,4 +57,6 @@ public interface AuthService {
   void resetPassword(PasswordResetConfirmRequest request, String ipAddress);
 
   LoginResponse.UserInfo getCurrentUser(Long userId);
+
+  StepUpVerifyResponse stepUpVerify(StepUpVerifyRequest request, String accessToken, String deviceId);
 }

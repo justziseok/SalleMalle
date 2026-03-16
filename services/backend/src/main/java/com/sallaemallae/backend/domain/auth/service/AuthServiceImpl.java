@@ -14,6 +14,8 @@ import com.sallaemallae.backend.domain.auth.dto.SendCodeRequest;
 import com.sallaemallae.backend.domain.auth.dto.SendCodeResponse;
 import com.sallaemallae.backend.domain.auth.dto.SignupRequest;
 import com.sallaemallae.backend.domain.auth.dto.SignupResponse;
+import com.sallaemallae.backend.domain.auth.dto.StepUpVerifyRequest;
+import com.sallaemallae.backend.domain.auth.dto.StepUpVerifyResponse;
 import com.sallaemallae.backend.domain.auth.dto.TermAgreementDto;
 import com.sallaemallae.backend.domain.auth.dto.VerifyCodeRequest;
 import com.sallaemallae.backend.domain.auth.dto.VerifyCodeResponse;
@@ -817,6 +819,59 @@ public class AuthServiceImpl implements AuthService {
         .orElse(null);
 
     return LoginResponse.UserInfo.from(user, provider, lastLoginAt);
+  }
+
+  @Override
+  @Transactional(readOnly = true)
+  public StepUpVerifyResponse stepUpVerify(StepUpVerifyRequest request, String accessToken,
+      String deviceId) {
+
+    // 1. 현재 AT에서 사용자 정보 추출
+    Claims claims = jwtProvider.getClaimsIgnoreExpiration(accessToken);
+    Long userId = Long.parseLong(claims.getSubject());
+    String tokenDeviceId = claims.get("deviceId", String.class);
+    String jti = claims.get("jti", String.class);
+
+    // 2. 디바이스 검증
+    if (!deviceId.equals(tokenDeviceId)) {
+      throw new BusinessException(AuthErrorCode.TOKEN_DEVICE_MISMATCH);
+    }
+
+    // 3. 사용자 조회
+    User user = userRepository.findById(userId)
+        .orElseThrow(() -> new BusinessException(AuthErrorCode.AUTH_UNAUTHORIZED));
+
+    // 4. 인증 방식별 검증
+    String method = request.method().toUpperCase();
+    switch (method) {
+      case "PASSWORD" -> {
+        if (user.getPasswordHash() == null) {
+          throw new BusinessException(AuthErrorCode.PWD_SOCIAL_ACCOUNT);
+        }
+        if (request.password() == null || request.password().isBlank()) {
+          throw new BusinessException(AuthErrorCode.LOGIN_INVALID_CREDENTIALS);
+        }
+        if (!passwordEncoder.matches(request.password(), user.getPasswordHash())) {
+          throw new BusinessException(AuthErrorCode.PWD_WRONG_CURRENT);
+        }
+      }
+      default -> throw new BusinessException(AuthErrorCode.AUTH_STEP_UP_INVALID_METHOD);
+    }
+
+    // 5. 기존 AT 블랙리스트 등록
+    long remainingExpiration = jwtProvider.getRemainingExpiration(accessToken);
+    if (remainingExpiration > 0) {
+      redisTokenService.addToBlacklist(jti, remainingExpiration, "step_up");
+    }
+
+    // 6. ELEVATED Access Token 발급
+    String role = user.isAdmin() ? "ADMIN" : "USER";
+    String elevatedToken = jwtProvider.createElevatedAccessToken(
+        userId, role, user.getTokenVersion(), deviceId);
+
+    log.info("Step-up authentication completed for user {}", userId);
+
+    return StepUpVerifyResponse.of(elevatedToken, jwtProvider.getAccessTokenExpirationSeconds());
   }
 
   private AuthProvider determineProvider(User user) {
