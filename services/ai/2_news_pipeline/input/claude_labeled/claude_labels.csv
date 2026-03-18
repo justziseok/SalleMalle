@@ -1,0 +1,101 @@
+row,title_short,name,finbert_label,llm_label,claude_label,claude_reason
+1,코스피 순매수·순매도 상위종목 데이터,SK하이닉스,NEUTRAL,NEUTRAL,NEUTRAL,단순 매매 데이터 나열
+2,삼성 무풍에어컨 200만대 돌파,삼성전자,POSITIVE,POSITIVE,POSITIVE,판매량 이정표 달성
+3,EV6 독일 매체에서 폭스바겐보다 우수 평가,기아,POSITIVE,POSITIVE,POSITIVE,해외 전문지 호평
+4,은평 대조1 재개발 공사 중단 공사비 미지급,현대건설,NEGATIVE,NEGATIVE,NEGATIVE,공사 중단+대금 미수
+5,갤럭시 특수 이커머스 경쟁 치열 사전예약 호조,삼성전자,POSITIVE,POSITIVE,POSITIVE,사전예약 흥행
+6,가동률 떨어지고 재고 늘고 삼성LG 수요 직격탄,삼성전자,NEGATIVE,NEGATIVE,NEGATIVE,생산 감축+재고 증가
+7,LG화학 석화 65분기만 적자 유력,LG화학,NEGATIVE,NEGATIVE,NEGATIVE,핵심 사업부 적자 전환
+8,삼성전자 비스포크 인피니트 전담 서비스 도입,삼성전자,POSITIVE,POSITIVE,POSITIVE,프리미엄 서비스 강화
+9,상호출자기업 담합 과징금 5000억,대한전선,NEGATIVE,NEGATIVE,NEGATIVE,담합 제재 부정적
+10,SK머티리얼즈 특수가스 탄소발자국 인증,SK하이닉스,POSITIVE,POSITIVE,POSITIVE,ESG 친환경 인증
+11,포스코퓨처엠 DJSI 아태 상위 20% 진입,포스코퓨처엠,POSITIVE,POSITIVE,POSITIVE,ESG 지수 편입
+12,삼성디스플레이 QD OLED 수율 85% 달성,삼성전자,POSITIVE,POSITIVE,POSITIVE,핵심 기술 수율 개선
+13,금융주 산 외인 웃고 삼전 개미 울었다,삼성전자,NEUTRAL,NEUTRAL,NEUTRAL,횡보장 혼재 분석
+14,상반기 무역적자 103억달러 역대 최대,삼성전자,NEGATIVE,NEGATIVE,NEGATIVE,거시경제 악재
+15,K배터리가 모자란 딱 하나 음극재 중국 장악 우려,LG화학,NEGATIVE,NEGATIVE,NEGATIVE,공급망 리스크
+16,SK하이닉스 서강대 시스템반도체공학과 MOU,SK하이닉스,POSITIVE,POSITIVE,POSITIVE,인재 양성 투자
+17,LGCNS NH농협 생성형AI 플랫폼 수주,LG씨엔에스,POSITIVE,POSITIVE,POSITIVE,AI 신규 수주
+18,에스엘 5.72% 상승 체결강도 182%,에스엘,POSITIVE,POSITIVE,POSITIVE,주가 상승+강한 매수세
+19,파월 쇼크 삼성전자 5만전자 외인기관 매도,SK하이닉스,NEGATIVE,NEGATIVE,NEGATIVE,금리 인상 충격 주가 하락
+20,현대차 매출 최대인데 영업이익 감소,현대차,NEGATIVE,NEGATIVE,NEGATIVE,이익 감소가 핵심
+21,하나證 LG이노텍 상반기 양호 하반기 기대,LG이노텍,POSITIVE,POSITIVE,POSITIVE,증권사 긍정 전망
+22,현대건설 배구 일시대체선수 등록,현대건설,NEUTRAL,NEUTRAL,NEUTRAL,스포츠 뉴스 주가 무관
+23,한화투자증권 에스엘 매수 목표가 유지,에스엘,POSITIVE,POSITIVE,POSITIVE,매수 의견 유지
+24,대한전선 3.22% 상승 체결강도 180%,대한전선,POSITIVE,POSITIVE,POSITIVE,주가 상승+매수 강세
+25,하나금융지주 3.32% 상승 체결강도 310%,하나금융지주,POSITIVE,POSITIVE,POSITIVE,주가 상승+매수 강세
+26,삼성전자 올해 매출 300조 달성 청신호,삼성전자,POSITIVE,POSITIVE,POSITIVE,역대 최대 실적 전망
+27,한국타이어 미국 대회 타이어 독점 공급,한국타이어앤테크놀로지,POSITIVE,POSITIVE,POSITIVE,해외 사업 확대
+28,바이든 삼성 반도체 방문 IPEF 참여,삼성전자,NEUTRAL,NEUTRAL,NEUTRAL,외교 행사 직접 영향 제한적
+29,미국이어 삼성도 임협 난항 노사문제,삼성전자,NEGATIVE,NEGATIVE,NEGATIVE,노사 갈등 리스크
+30,골드만삭스 삼성전자 반도체 이익 83% 급감 전망,SK하이닉스,NEGATIVE,NEGATIVE,NEGATIVE,반도체 업황 급악화
+31,KB증권 LG화학 기초 ELS 공모,LG화학,NEUTRAL,NEUTRAL,NEUTRAL,금융상품 단순 공지
+32,한화생명금융서비스 IPO 3년 내 추진,한화생명,POSITIVE,POSITIVE,POSITIVE,자회사 상장 계획
+33,미국CPI 안도 대형주 강세 포스코그룹 급등,LG화학,POSITIVE,POSITIVE,POSITIVE,시장 전반 강세
+34,아토리서치 코스닥 상장 추진,삼성전자,POSITIVE,POSITIVE,NEUTRAL,삼성전자와 무관한 뉴스
+35,우리카드 연패 OK금융 약진 배구,현대건설,NEUTRAL,NEUTRAL,NEUTRAL,스포츠 뉴스 주가 무관
+36,포스코 외국인 지분율 40% 위협 23년 최저치,포스코퓨처엠,NEGATIVE,NEGATIVE,NEGATIVE,외국인 대량 매도
+37,기아 노조 국내투자 촉구 경영권 침해,기아,NEGATIVE,NEGATIVE,NEGATIVE,노조 압박+비용 증가 우려
+38,개인 이차전지주 15조 순매수 평가손실,포스코퓨처엠,NEGATIVE,NEGATIVE,NEGATIVE,고점 추종 매수 손실
+39,2차전지 추풍낙엽 코스피 약세,포스코퓨처엠,NEGATIVE,NEGATIVE,NEGATIVE,섹터 전반 하락
+40,신세계인터 자주 고무장갑 140만개 돌파,신세계,POSITIVE,POSITIVE,POSITIVE,히트상품 판매 호조
+41,일본 격투기 대회 + 파라다이스시티 셰프 행사,파라다이스,NEUTRAL,POSITIVE,NEUTRAL,단순 프로모션 이벤트
+42,LG엔솔 상장 연준 긴축 경계심 최고조,삼성전자,NEUTRAL,NEGATIVE,NEGATIVE,시장 불확실성 증가
+43,효성 고객몰입경영 친환경 섬유 등,효성티앤씨,NEUTRAL,POSITIVE,POSITIVE,사업 확대+친환경 성장
+44,삼성전자 한미반도체 기관외국인 순매수 코스피 상승,LG화학,NEUTRAL,POSITIVE,NEUTRAL,시장 데이터 나열 LG화학과 직접 무관
+45,한국타이어 구매시 상품권 스타벅스 쿠폰,한국타이어앤테크놀로지,NEUTRAL,POSITIVE,NEUTRAL,단순 판촉 행사
+46,재벌 일감몰아주기 1천억 감세 비판,삼성전자,NEUTRAL,NEGATIVE,NEGATIVE,규제 리스크+여론 악화
+47,SKT MWC 시각장애인 AI 서비스 3년 연속 수상,SK,POSITIVE,NEUTRAL,POSITIVE,기술력 인정 수상
+48,우리금융 공적자금 매입 민영화,한화생명,NEUTRAL,NEGATIVE,NEUTRAL,한화생명과 직접 무관
+49,K배터리 3사 미국 공장 건설 수요 공급 초과,SK,POSITIVE,NEUTRAL,POSITIVE,미국 시장 확대 투자
+50,예술이 되는 가전 프리미엄 차별화,삼성전자,NEUTRAL,POSITIVE,NEUTRAL,업계 트렌드 기사
+51,기아 야구 외국인 투수 앤더슨 영입,기아,NEUTRAL,POSITIVE,NEUTRAL,스포츠 뉴스 주가 무관
+52,HD현대마린솔루션 코스피 상장 예비심사 승인,HD현대중공업,NEUTRAL,POSITIVE,POSITIVE,자회사 상장 진전
+53,GTX-C 창동역 지하화 4000억 추가 비용,현대건설,NEGATIVE,NEUTRAL,NEUTRAL,추가비용 있으나 사업 진행 확정
+54,건영 라포르테 블랑 서현 분양,삼성전자,NEUTRAL,POSITIVE,NEUTRAL,삼성전자와 무관
+55,침대업계 프리미엄 체험매장 확대 전망,현대백화점,NEUTRAL,POSITIVE,NEUTRAL,업계 동향 직접 영향 제한적
+56,대우건설 매도잔량 377% 급증,대우건설,POSITIVE,NEGATIVE,NEGATIVE,매도 압력 급증 부정적
+57,건설사 시공현장 영상촬영 확대 동참,대우건설,NEUTRAL,POSITIVE,NEUTRAL,업계 공동 대응
+58,한총리 수도권 지방대 증원 반도체 간담회,SK하이닉스,NEUTRAL,POSITIVE,POSITIVE,정부 반도체 인재 지원
+59,종근당 임상시험 승인 최다,대웅제약,POSITIVE,NEUTRAL,NEUTRAL,대웅제약 직접 언급 없음
+60,네옴시티 640조 수주 대전 한국기업 러브콜,현대건설,NEUTRAL,POSITIVE,POSITIVE,대형 해외 수주 기회
+61,SKT 부산모터쇼 UAM 미래상 제시,SK,POSITIVE,NEUTRAL,NEUTRAL,전시 홍보 수준
+62,코스피 2400대 보합 등락,SK하이닉스,NEUTRAL,NEGATIVE,NEUTRAL,시장 보합 특별 영향 없음
+63,KB증권 PF 대해부 보수적 관리,현대건설,NEUTRAL,POSITIVE,NEUTRAL,KB증권 기사 현대건설 간접
+64,힐스테이트 어울림 청주사직 분양 예정,현대건설,NEUTRAL,POSITIVE,NEUTRAL,신규 분양 홍보성 기사
+65,흥국생명이 현대건설 제치고 배구 1위,현대건설,NEUTRAL,POSITIVE,NEUTRAL,스포츠 뉴스 주가 무관
+66,빈살만 잡으러 간다 한국 건설 중동 재시동,대우건설,NEUTRAL,POSITIVE,POSITIVE,해외 수주 확대 기회
+67,건설사 항공모빌리티 버티포트 사업 확대,대우건설,NEUTRAL,POSITIVE,POSITIVE,미래 신사업 진출
+68,대기업 배당금 줄었다 이재용 1위,KT&G,POSITIVE,NEGATIVE,NEUTRAL,KT&G 직접 언급 없음 배당 감소 업계 전반
+69,롯데하이마트 쎄일하마 행사,삼성전자,NEUTRAL,POSITIVE,NEUTRAL,유통 행사 삼성전자 직접 영향 없음
+70,SKT CES 2023 그룹사 7곳 공동 전시관,SK하이닉스,NEUTRAL,POSITIVE,NEUTRAL,전시회 참가 공지
+71,저축은행 대출 빗장 카드론 잔액 역대 최대,삼성카드,NEUTRAL,NEGATIVE,NEUTRAL,카드론 증가는 수익이나 건전성 리스크 혼재
+72,서울대 출신 대기업 CEO 3년째 감소,삼성전기,NEGATIVE,NEUTRAL,NEUTRAL,삼성전기와 무관한 인사 통계
+73,SK바이오팜 세노바메이트 블록버스터 전망,SK,POSITIVE,NEUTRAL,POSITIVE,핵심 신약 성장 전망
+74,롯데하이마트 인싸 페스티벌 개최,삼성전자,NEUTRAL,POSITIVE,NEUTRAL,유통 행사 삼성전자 직접 영향 없음
+75,반값 전기차 중국 LFP 배터리 부상,포스코퓨처엠,NEUTRAL,POSITIVE,NEGATIVE,중국 LFP 확대는 한국 양극재 기업에 위협
+76,코스피 상승 2200 회복 외국인 10일 연속 순매수,삼성전자,POSITIVE,NEUTRAL,POSITIVE,시장 반등+외국인 매수
+77,한-이집트 전기차 해수담수화 협력 MOU,삼성전자,NEUTRAL,POSITIVE,NEUTRAL,외교 행사 직접 영향 제한적
+78,바이든 오산 공군기지 방문 경제안보 동맹,삼성전자,NEUTRAL,POSITIVE,NEUTRAL,외교 행사 직접 영향 제한적
+79,윤 다보스포럼 한국의 밤 부산엑스포 유치,한화생명,NEUTRAL,POSITIVE,NEUTRAL,한화생명과 무관
+80,항공우주 역할감소 우려 국정과제 제외,한국항공우주,NEGATIVE,NEUTRAL,NEGATIVE,정부 관심 축소 사업 위축 우려
+81,마이크론 직원 10% 4800명 해고,SK하이닉스,NEUTRAL,NEGATIVE,NEGATIVE,반도체 업황 악화 신호
+82,카카오 삼성전자 기관외국인 순매수 코스피 상승,포스코퓨처엠,NEUTRAL,POSITIVE,NEUTRAL,시장 데이터 나열
+83,CES 인기 시들 현대차 기아 두산 불참,기아,NEGATIVE,NEGATIVE,NEGATIVE,전시회 불참 내실 다지기라 하나 부정적 인식
+84,현대모비스 컵대회 결승 진출 농구,현대모비스,POSITIVE,NEUTRAL,NEUTRAL,스포츠 뉴스 주가 무관
+85,세계 100대 반도체 한국 3곳뿐 모래위 강국,삼성전자,POSITIVE,NEGATIVE,NEGATIVE,반도체 생태계 취약성 지적
+86,갤워치5 건강관리 웰니스 혁신,삼성전자,NEUTRAL,POSITIVE,POSITIVE,신제품 혁신 방향 제시
+87,에너지 관련 종목 승승장구 친환경 화석 동반 강세,한화솔루션,NEUTRAL,NEUTRAL,NEUTRAL,업종 전반 분석 기사
+88,대기업 중고차 판매 허용 기아 정읍 진출,기아,NEUTRAL,NEGATIVE,NEUTRAL,규제 완화되나 지역 반발 혼재
+89,이재용 회장 반도체 위기 조기 등판,SK하이닉스,NEUTRAL,NEGATIVE,NEGATIVE,반도체 위기 부각
+90,연합뉴스 헤드라인 안철수 정국,한국타이어앤테크놀로지,NEGATIVE,NEGATIVE,NEUTRAL,한국타이어와 완전 무관
+91,금융권 인사 낙하산 NH 우리 신한,우리금융지주,NEUTRAL,NEUTRAL,NEUTRAL,CEO 인사 불확실성 있으나 중립
+92,유진투자 삼성전자 목표가 하향 8만8천원,삼성전자,NEGATIVE,NEUTRAL,NEGATIVE,목표가 하향은 부정적
+93,물적분할 대신 현물출자 재벌 잔머리 비판,현대모비스,NEUTRAL,NEUTRAL,NEGATIVE,지배구조 비판 주주가치 훼손 우려
+94,대구경북 2차전지 시가총액 지형도,포스코퓨처엠,NEUTRAL,NEUTRAL,NEUTRAL,산업 현황 분석
+95,1200개 중 900개 목표가 하향 반도체 소비재 상향,우리금융지주,POSITIVE,NEUTRAL,NEUTRAL,우리금융 직접 언급 없음 시장 전반 분석
+96,기관 팔자 코스피 하락 마감,현대로템,NEUTRAL,NEUTRAL,NEGATIVE,시장 하락 부정적
+97,코스맥스엔비티 3.05% 상승 체결강도 190%,코스맥스,POSITIVE,NEUTRAL,POSITIVE,주가 상승+매수 강세
+98,한화오션 HD현대중공업 명예훼손 고소 법적분쟁,HD현대중공업,NEGATIVE,NEGATIVE,NEGATIVE,법적 분쟁 리스크
+99,SKC MCNS 폴리우레탄 재생기술 국내 최초 상용화,SK,POSITIVE,NEUTRAL,POSITIVE,친환경 신기술 상용화
+100,중국 따돌려라 정부 반도체 예산 확대,삼성전자,NEUTRAL,NEUTRAL,NEUTRAL,정부 정책 방향 간접적
