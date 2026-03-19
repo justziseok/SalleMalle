@@ -26,10 +26,9 @@ export default function ProtectedPage({ children }: Props) {
   }, [pathname]);
 
   const {
-    isLoading: isAuthCheckLoading,
     isError: isAuthCheckError,
   } = useQuery({
-    queryKey: ["auth", "me", pathname],
+    queryKey: ["auth", "me"],
     queryFn: () => getMe(),
     enabled: authStatus === "authenticated",
     retry: false,
@@ -57,7 +56,7 @@ export default function ProtectedPage({ children }: Props) {
     router.replace(`/auth/login?redirect=${encodeURIComponent(redirectPath)}`);
   }, [clearAuth, getRedirectPath, isAuthCheckError, router]);
 
-  if (authStatus !== "authenticated" || isAuthCheckLoading) {
+  if (authStatus === "restoring") {
     return (
       <main className="flex min-h-[40vh] items-center justify-center bg-[color:var(--color-bg-primary)]">
         <p className="typo-body-md text-[color:var(--color-text-secondary)]">로그인 상태를 확인하는 중...</p>
@@ -65,7 +64,7 @@ export default function ProtectedPage({ children }: Props) {
     );
   }
 
-  if (isAuthCheckError) {
+  if (authStatus === "unauthenticated") {
     return null;
   }
 
