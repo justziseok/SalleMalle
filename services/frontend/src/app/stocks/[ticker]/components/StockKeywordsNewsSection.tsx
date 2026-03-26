@@ -116,14 +116,18 @@ export default function StockKeywordsNewsSection({ keywords, isLoading, onNewsSe
                         key={newsKey}
                         type="button"
                         onClick={() => onNewsSelect(item.id as number)}
-                        className="block w-full text-left transition-colors hover:text-[color:var(--color-text-interactive-primary)]"
+                        className="block w-full rounded-2xl px-3 py-2 text-left transition-colors hover:bg-[color:var(--color-bg-secondary)] hover:text-[color:var(--color-text-interactive-primary)]"
                       >
                         {content}
                       </button>
                     );
                   }
 
-                  return <div key={newsKey}>{content}</div>;
+                  return (
+                    <div key={newsKey} className="rounded-2xl px-3 py-2">
+                      {content}
+                    </div>
+                  );
                 })
               ) : (
                 <div className="rounded-2xl bg-[color:var(--color-bg-secondary)] px-4 py-5 text-sm font-medium text-[color:var(--color-text-secondary)]">

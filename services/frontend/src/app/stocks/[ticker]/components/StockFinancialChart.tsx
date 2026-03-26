@@ -104,6 +104,7 @@ export default function StockFinancialChart({ financials, type }: Props) {
             show: false,
           },
           axisLabel: {
+            interval: 0,
             color: textSecondary,
             margin: isQuarterly ? 20 : 12,
             formatter: (value: string, index: number) => {
